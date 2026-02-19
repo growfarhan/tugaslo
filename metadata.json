@@ -1,0 +1,8 @@
+{
+  "name": "TUGASLO! - Sistem Penugasan",
+  "description": "A comprehensive task management system with roles for Admins, Members, and Mentors, featuring feed, tasks, attendance with GPS, and real-time messaging.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
